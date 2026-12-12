@@ -1,0 +1,31 @@
+# Copies a release (its notes and all its files) from quantag/cpu-qpu, while that repository is public.
+# Later releases are published here directly by cpu-qpu's release workflow.
+name: Import a release from cpu-qpu
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag, e.g. v1.9.0"
+        required: true
+      latest:
+        description: "Mark as the latest release"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Copy the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          mkdir dist
+          gh release download "$TAG" --repo quantag/cpu-qpu --dir dist
+          gh release view "$TAG" --repo quantag/cpu-qpu --json body -q .body > notes.md
+          sed -i 's#github.com/quantag/cpu-qpu/releases#github.com/quantag/qnative-releases/releases#g' notes.md
+          ls -la dist
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target main --title "QNative $TAG" \
+            --notes-file notes.md --latest=${{ inputs.latest }} dist/*
