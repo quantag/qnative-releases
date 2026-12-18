@@ -1,0 +1,15 @@
+Origin: QNative
+Label: QNative
+Suite: stable
+Codename: stable
+Date: Fri, 18 Dec 2026 15:53:23 UTC
+Architectures: amd64 arm64
+Components: main
+Description: QNative by Quantag IT Solutions GmbH: qarm-cc, libqarm and the PostgreSQL extension
+SHA256:
+ a421f5bfc2b3739fafa74d20dc2fecd802f217a53accf6734473844ff35b36dc 13089 main/binary-amd64/Packages
+ be483e2379a1d058c133a1effa7ab282cf2a61b3363e6b1b4403352841a74144 2157 main/binary-amd64/Packages.gz
+ 4267cf71134f3f804f7ebf54ae44050f0d892e648eab4dc384492f3de9740eae 2068 main/binary-amd64/Packages.xz
+ a84d70b974743362602038b5fdb85042506bcee17c53d57df4933a64f65ed92f 13087 main/binary-arm64/Packages
+ d41f9c89f8f7373e55ccd48312884301b35067569d83d306c12880a6a37996b8 2157 main/binary-arm64/Packages.gz
+ c67dd49d0236650c533515e870e40cb1e67d5d68dc2cb634492c7b11d795a975 2068 main/binary-arm64/Packages.xz

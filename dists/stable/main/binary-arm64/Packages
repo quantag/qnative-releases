@@ -1,0 +1,287 @@
+Package: libqarm
+Version: 1.18.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 468
+Depends: libc6 (>= 2.35), libcurl4, libgomp1
+Provides: libqarm1, libqarm-dev
+Section: libs
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: QNative's quantum runtime as a C library
+ libqarm runs quantum circuits, VQE, QAOA, time evolution and chemistry on an exact
+ simulator built in, and sends circuits to quantum hardware (IBM Quantum and others)
+ when a program asks for it. With its headers: cc prog.c $(pkg-config --cflags --libs qarm).
+Filename: pool/main/libqarm/libqarm_1.18.0_arm64.deb
+Size: 170644
+SHA256: b1f277ff1c57c8e7be4ba47dec17e0db75cf09b26f938bb1b1b6e8fd66117201
+
+Package: libqarm
+Version: 1.19.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 502
+Depends: libc6 (>= 2.35), libcurl4, libgomp1
+Provides: libqarm1, libqarm-dev
+Section: libs
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: QNative's quantum runtime as a C library
+ libqarm runs quantum circuits, VQE, QAOA, time evolution and chemistry on an exact
+ simulator built in, and sends circuits to quantum hardware (IBM Quantum and others)
+ when a program asks for it. With its headers: cc prog.c $(pkg-config --cflags --libs qarm).
+Filename: pool/main/libqarm/libqarm_1.19.0_arm64.deb
+Size: 185168
+SHA256: eba383ab4cb797e25c57c8c624ebe50a25efa36be69e518fa5896cf3c33002a4
+
+Package: postgresql-15-qnative
+Version: 1.18.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 555
+Depends: postgresql-15, libc6 (>= 2.35), libcurl4
+Section: database
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: quantum functions in SQL for PostgreSQL 15
+ The extension qnative: qrand, qcounts, qvqe, qaoa and the other QNative functions, computed
+ on the server's own processor, and on quantum hardware only when a superuser has allowed it.
+ After the installation, in each database, as a superuser: CREATE EXTENSION qnative;
+ SQL to learn from is in /usr/share/doc/postgresql-15-qnative/examples.
+Filename: pool/main/postgresql-15-qnative/postgresql-15-qnative_1.18.0_arm64.deb
+Size: 233000
+SHA256: 215c5370d05de93f8576ffe4091ad72d0601fb0ecfa3f4675fa771ce7b481ba8
+
+Package: postgresql-15-qnative
+Version: 1.19.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 595
+Depends: postgresql-15, libc6 (>= 2.35), libcurl4
+Section: database
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: quantum functions in SQL for PostgreSQL 15
+ The extension qnative: qrand, qcounts, qvqe, qaoa and the other QNative functions, computed
+ on the server's own processor, and on quantum hardware only when a superuser has allowed it.
+ After the installation, in each database, as a superuser: CREATE EXTENSION qnative;
+ SQL to learn from is in /usr/share/doc/postgresql-15-qnative/examples.
+Filename: pool/main/postgresql-15-qnative/postgresql-15-qnative_1.19.0_arm64.deb
+Size: 245944
+SHA256: bc6186533fc09e4b36fc7d15b34e3523ed51f211cbcacced63686851bb8eab73
+
+Package: postgresql-16-qnative
+Version: 1.18.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 555
+Depends: postgresql-16, libc6 (>= 2.35), libcurl4
+Section: database
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: quantum functions in SQL for PostgreSQL 16
+ The extension qnative: qrand, qcounts, qvqe, qaoa and the other QNative functions, computed
+ on the server's own processor, and on quantum hardware only when a superuser has allowed it.
+ After the installation, in each database, as a superuser: CREATE EXTENSION qnative;
+ SQL to learn from is in /usr/share/doc/postgresql-16-qnative/examples.
+Filename: pool/main/postgresql-16-qnative/postgresql-16-qnative_1.18.0_arm64.deb
+Size: 232984
+SHA256: 5bd827a2ad18b6050f77ebe37142f849fb0b2b7e8d01ba2384e04c8ff97003db
+
+Package: postgresql-16-qnative
+Version: 1.19.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 595
+Depends: postgresql-16, libc6 (>= 2.35), libcurl4
+Section: database
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: quantum functions in SQL for PostgreSQL 16
+ The extension qnative: qrand, qcounts, qvqe, qaoa and the other QNative functions, computed
+ on the server's own processor, and on quantum hardware only when a superuser has allowed it.
+ After the installation, in each database, as a superuser: CREATE EXTENSION qnative;
+ SQL to learn from is in /usr/share/doc/postgresql-16-qnative/examples.
+Filename: pool/main/postgresql-16-qnative/postgresql-16-qnative_1.19.0_arm64.deb
+Size: 245976
+SHA256: 428787e32779da2c7f47a21e269133c2fb1131fcb898c282317afedf3585d77f
+
+Package: postgresql-17-qnative
+Version: 1.18.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 555
+Depends: postgresql-17, libc6 (>= 2.35), libcurl4
+Section: database
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: quantum functions in SQL for PostgreSQL 17
+ The extension qnative: qrand, qcounts, qvqe, qaoa and the other QNative functions, computed
+ on the server's own processor, and on quantum hardware only when a superuser has allowed it.
+ After the installation, in each database, as a superuser: CREATE EXTENSION qnative;
+ SQL to learn from is in /usr/share/doc/postgresql-17-qnative/examples.
+Filename: pool/main/postgresql-17-qnative/postgresql-17-qnative_1.18.0_arm64.deb
+Size: 232888
+SHA256: 325f55537ff55392a4517dc12f4a8ad948be3ecb6a135396884801ae39545d9b
+
+Package: postgresql-17-qnative
+Version: 1.19.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 595
+Depends: postgresql-17, libc6 (>= 2.35), libcurl4
+Section: database
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: quantum functions in SQL for PostgreSQL 17
+ The extension qnative: qrand, qcounts, qvqe, qaoa and the other QNative functions, computed
+ on the server's own processor, and on quantum hardware only when a superuser has allowed it.
+ After the installation, in each database, as a superuser: CREATE EXTENSION qnative;
+ SQL to learn from is in /usr/share/doc/postgresql-17-qnative/examples.
+Filename: pool/main/postgresql-17-qnative/postgresql-17-qnative_1.19.0_arm64.deb
+Size: 245924
+SHA256: 9f4161f2cbb5398790217a16e1435050b7375822372574fd35d090042ccef1b1
+
+Package: postgresql-18-qnative
+Version: 1.18.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 555
+Depends: postgresql-18, libc6 (>= 2.35), libcurl4
+Section: database
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: quantum functions in SQL for PostgreSQL 18
+ The extension qnative: qrand, qcounts, qvqe, qaoa and the other QNative functions, computed
+ on the server's own processor, and on quantum hardware only when a superuser has allowed it.
+ After the installation, in each database, as a superuser: CREATE EXTENSION qnative;
+ SQL to learn from is in /usr/share/doc/postgresql-18-qnative/examples.
+Filename: pool/main/postgresql-18-qnative/postgresql-18-qnative_1.18.0_arm64.deb
+Size: 233040
+SHA256: 19c50042e1aae07f8f87922e4131d56e704eb482edc0259b5d5ddbc4f1fd72a0
+
+Package: postgresql-18-qnative
+Version: 1.19.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 595
+Depends: postgresql-18, libc6 (>= 2.35), libcurl4
+Section: database
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: quantum functions in SQL for PostgreSQL 18
+ The extension qnative: qrand, qcounts, qvqe, qaoa and the other QNative functions, computed
+ on the server's own processor, and on quantum hardware only when a superuser has allowed it.
+ After the installation, in each database, as a superuser: CREATE EXTENSION qnative;
+ SQL to learn from is in /usr/share/doc/postgresql-18-qnative/examples.
+Filename: pool/main/postgresql-18-qnative/postgresql-18-qnative_1.19.0_arm64.deb
+Size: 245892
+SHA256: d9629a8569202285807eb8884b5e28da075143ef7188220a78e0cc28b6ea586d
+
+Package: postgresql-19-qnative
+Version: 1.18.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 555
+Depends: postgresql-19, libc6 (>= 2.35), libcurl4
+Section: database
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: quantum functions in SQL for PostgreSQL 19
+ The extension qnative: qrand, qcounts, qvqe, qaoa and the other QNative functions, computed
+ on the server's own processor, and on quantum hardware only when a superuser has allowed it.
+ After the installation, in each database, as a superuser: CREATE EXTENSION qnative;
+ SQL to learn from is in /usr/share/doc/postgresql-19-qnative/examples.
+Filename: pool/main/postgresql-19-qnative/postgresql-19-qnative_1.18.0_arm64.deb
+Size: 233056
+SHA256: 09d93b7f6e7e0311e39ef9ed2d6728a3d91ca0b87862f4b8676b49158924b79d
+
+Package: postgresql-19-qnative
+Version: 1.19.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 595
+Depends: postgresql-19, libc6 (>= 2.35), libcurl4
+Section: database
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: quantum functions in SQL for PostgreSQL 19
+ The extension qnative: qrand, qcounts, qvqe, qaoa and the other QNative functions, computed
+ on the server's own processor, and on quantum hardware only when a superuser has allowed it.
+ After the installation, in each database, as a superuser: CREATE EXTENSION qnative;
+ SQL to learn from is in /usr/share/doc/postgresql-19-qnative/examples.
+Filename: pool/main/postgresql-19-qnative/postgresql-19-qnative_1.19.0_arm64.deb
+Size: 245960
+SHA256: 5cbfe01365276cb74b2c8fd8b712374242d59d6ebcfa922ba46f680c73062db3
+
+Package: qarm-cc
+Version: 1.18.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 52735
+Depends: libqarm (= 1.18.0), libc6 (>= 2.35), libglib2.0-0, zlib1g, libcurl4, libgomp1, python3
+Recommends: gcc, libc6-dev, gcc-x86-64-linux-gnu, libc6-dev-amd64-cross
+Suggests: clang-18 | clang-19
+Section: devel
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: compiler and launcher for C programs with quantum instructions
+ qarm-cc builds a C program that uses qarm.h, for AArch64 or x86-64 Linux, or for this
+ system with libqarm (--native). qarm-run runs it: in QEMU with QNative's plugin, where a
+ quantum instruction is executed by the quantum runtime (an exact simulator by default).
+ With the examples and the QISA specification in /usr/share/qarm and /usr/share/doc/qarm.
+Filename: pool/main/qarm-cc/qarm-cc_1.18.0_arm64.deb
+Size: 13119728
+SHA256: 726e93bc9a56792f272c6dc93b03dd2af0023622cf84d1c6fcfca61b443aa0f2
+
+Package: qarm-cc
+Version: 1.19.0
+Architecture: arm64
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 52789
+Depends: libqarm (= 1.19.0), libc6 (>= 2.35), libglib2.0-0, zlib1g, libcurl4, libgomp1, python3
+Recommends: gcc, libc6-dev, gcc-x86-64-linux-gnu, libc6-dev-amd64-cross
+Suggests: clang-18 | clang-19
+Section: devel
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: compiler and launcher for C programs with quantum instructions
+ qarm-cc builds a C program that uses qarm.h, for AArch64 or x86-64 Linux, or for this
+ system with libqarm (--native). qarm-run runs it: in QEMU with QNative's plugin, where a
+ quantum instruction is executed by the quantum runtime (an exact simulator by default).
+ With the examples and the QISA specification in /usr/share/qarm and /usr/share/doc/qarm.
+Filename: pool/main/qarm-cc/qarm-cc_1.19.0_arm64.deb
+Size: 13141076
+SHA256: 306b2fcfb8bbedf8660876325085c5ed0961f9903564fb1fd1d1ca65af6ca23e
+
+Package: qnative
+Version: 1.18.0
+Architecture: all
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 1
+Depends: qarm-cc (>= 1.18.0), libqarm (>= 1.18.0)
+Section: metapackages
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: QNative: quantum instructions and functions for ordinary programs
+ Installs qarm-cc and qarm-run (C programs with quantum instructions) and libqarm (the
+ quantum runtime as a library). For PostgreSQL, install postgresql-<major>-qnative.
+Filename: pool/main/qnative/qnative_1.18.0_all.deb
+Size: 1072
+SHA256: 5704921da32d7e7e65b61c832bfdf84ac09f97b49e97cb77da77c73e527be42a
+
+Package: qnative
+Version: 1.19.0
+Architecture: all
+Maintainer: Quantag IT Solutions GmbH <info@quantag-it.com>
+Installed-Size: 1
+Depends: qarm-cc (>= 1.19.0), libqarm (>= 1.19.0)
+Section: metapackages
+Priority: optional
+Homepage: https://docs.qnative.site
+Description: QNative: quantum instructions and functions for ordinary programs
+ Installs qarm-cc and qarm-run (C programs with quantum instructions) and libqarm (the
+ quantum runtime as a library). For PostgreSQL, install postgresql-<major>-qnative.
+Filename: pool/main/qnative/qnative_1.19.0_all.deb
+Size: 1072
+SHA256: 5f74914202baa14511a60fb7652f42fb3875db668bc0d6197b37bd20aeed5d3b
