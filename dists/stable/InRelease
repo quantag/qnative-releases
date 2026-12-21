@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: QNative
+Label: QNative
+Suite: stable
+Codename: stable
+Date: Mon, 21 Dec 2026 07:19:58 UTC
+Architectures: amd64 arm64
+Components: main
+Description: QNative by Quantag IT Solutions GmbH: qarm-cc, libqarm and the PostgreSQL extension
+SHA256:
+ 06d14cf2993b27a53ccc2350fe6ca8ec8da84a140a67b9b40fe0b64d30d5579b 26179 main/binary-amd64/Packages
+ e4326824ae1134c4e7a02daaf89ee24b20f4737c09694a50219862c76bbff7cd 3159 main/binary-amd64/Packages.gz
+ 20ca62aaee5d007483d2c2b84f4f970d5f8d3dec8d6591ed882f9bb51bc331fd 2844 main/binary-amd64/Packages.xz
+ 025f081b2941eb25cb869cd3265ab9b16ffcc95d8e54bdcbf0ce6b3ff71a15b9 26175 main/binary-arm64/Packages
+ 65dd2e600541c628a6881344f72415931fac84ac08150194b5cf84947a15f5c0 3155 main/binary-arm64/Packages.gz
+ 3ee19ac5e02ca5dc19aab175ef48b608c41be95ba4382d3555a0374316a10113 2840 main/binary-arm64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEECGMwALgAeIBiUiQO6p6eNens4awFAmso0x4ACgkQ6p6eNens
+4ay1ihAAo23bm8r6AvcLEa63q5fXcEfVFTuZcw63ohay5DZ8/+y8oJZM3vRBbfPI
+FI96I3F5a/+3V8g5ZqzmSm4PeNtAjRy8lM6CqhGn4+kk6psv4/qGJP1y0tNeaJQR
+HRBNZSnK5Tb2D6J8s9DvOgDFsqUpq+rICq9wLWfNNIqXWDB9XPhzD+YWFGyipvJE
+G47crlUbTUrxGLXW6m6kzwFi9OVaB/vlGPPqY0wj3ij84EirRT5E4gQ3Llbd0V13
+3Me57OOJCm12EHm4svQyb9Ks/7pchE1CrGPR1G3/7WQ7jIt+a58cnkTyCyjD8Ymt
+5B12LoqV0hHnyiaNqs/zlQsl2+sPMH5MP/qD+foqEPn5ch4CN5Oh8X/Mw86p6uDR
+iiDOKt8oRNgAkAiTJjQ4hAcBucu6Q/niiuzeejpnFIxiq1G9+DDBH7LAgcWNZOA5
+FwXdtgK/U1FUbsvkk5njYEePFuNnqi+uH42uXhtGTwWEgOfI6b0ACzs5jzLXIkEc
+7jnM4Mj2751aRylb9BlEp8qZsinKnUioKYMQRMm6RB2Ugbg009DVHJAn8vcmI0UL
+XMWdZx2y/l6073+NlJZzmliGye2e9RfvIZ6ozfXCDSJc1F7m3QKxvXuJZgo+cs37
+eeC9dxBQKKjJrel+15w506EIoDkHvaVVUvAV+o16Qzfq5fLBAZo=
+=1BNY
+-----END PGP SIGNATURE-----

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QNative packages for Debian and Ubuntu</title>
+<meta name="description" content="Install QNative with apt on Debian and Ubuntu: qarm-cc, libqarm and the PostgreSQL extension.">
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1b1f24}
+pre{background:#f4f5f7;padding:1rem;overflow-x:auto;border-radius:6px}code{font-size:.92em}
+table{border-collapse:collapse}td,th{border:1px solid #d5d9df;padding:.3rem .7rem;text-align:left}</style></head>
+<body>
+<h1>QNative packages for Debian and Ubuntu</h1>
+<p>For Ubuntu 22.04 and later and Debian 12 and later, on x86-64 and ARM64.</p>
+<pre>sudo install -d /etc/apt/keyrings
+sudo curl -fsSL -o /etc/apt/keyrings/qnative.gpg https://apt.qnative.site/qnative.gpg
+echo "deb [signed-by=/etc/apt/keyrings/qnative.gpg] https://apt.qnative.site stable main" | sudo tee /etc/apt/sources.list.d/qnative.list
+sudo apt update
+sudo apt install qnative</pre>
+<p>Then <code>qarm-run --info</code>. For PostgreSQL, install the package of your server's version, for example
+<code>sudo apt install postgresql-17-qnative</code>, and run <code>CREATE EXTENSION qnative;</code> in a database.</p>
+<table><tr><th>Package</th><th>Latest version</th></tr>
+<tr><td><code>libqarm</code></td><td>1.21.0</td></tr>
+<tr><td><code>postgresql-15-qnative</code></td><td>1.21.0</td></tr>
+<tr><td><code>postgresql-16-qnative</code></td><td>1.21.0</td></tr>
+<tr><td><code>postgresql-17-qnative</code></td><td>1.21.0</td></tr>
+<tr><td><code>postgresql-18-qnative</code></td><td>1.21.0</td></tr>
+<tr><td><code>postgresql-19-qnative</code></td><td>1.21.0</td></tr>
+<tr><td><code>qarm-cc</code></td><td>1.21.0</td></tr>
+<tr><td><code>qnative</code></td><td>1.21.0</td></tr>
+</table>
+<p>The packages are signed with the key <code>0863 3000 B800 7880 6252 240E EA9E 9E35 E9EC E1AC</code>
+(<a href="qnative.asc">qnative.asc</a>).</p>
+<p><a href="https://docs.qnative.site">Documentation</a> ·
+<a href="https://github.com/quantag/qnative-releases/releases">All releases and other systems</a></p>
+</body></html>
